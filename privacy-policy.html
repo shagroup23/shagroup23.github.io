@@ -1,47 +1,60 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Privacy Policy - Builders Calculator</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StudySaathi</title>
   <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 24px; color: #222; }
-    h1, h2 { color: #0f62e6; }
+    :root { --primary: #087f89; --bg: #effbfc; --text: #073b45; --muted: #4f6b70; --card: #ffffff; --border: #d8ebed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 0 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin-top: 0; color: var(--primary); }
+    h2 { margin-top: 24px; font-size: 1.15rem; color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+    a { color: var(--primary); }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>App:</strong> Builders Calculator</p>
-  <p><strong>Contact:</strong> sha.group23@gmail.com</p>
-  <p><strong>Effective date:</strong> 2026-03-19</p>
+  <main>
+    <div class="card">
+      <p><a href="index.html">&larr; Back to StudySaathi Legal Home</a></p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: November 30, 2026 &bull; App: StudySaathi (<code>com.pat.studysaathi</code>)</p>
 
-  <h2>Information We Collect</h2>
-  <p>We do not require users to create an account or log in. We do not directly collect personal information such as name, email, or phone number.</p>
+      <p>StudySaathi is an offline student planner designed to help students organize study tasks, exams, timetables, and local study alarms. Your privacy is important to us, and StudySaathi is built to work entirely on your device without collecting or transmitting personal data.</p>
 
-  <h2>Third-Party Services</h2>
-  <p>This app uses third-party services that may collect information used to identify you.</p>
-  <ul>
-    <li><strong>Google AdMob</strong> (for ads): may collect device identifiers and ad interaction data.</li>
-  </ul>
+      <h2>1. Data We Collect</h2>
+      <p><strong>We do not collect, transmit, or sell any personal data.</strong> StudySaathi does not use user accounts, cloud servers, third-party analytics, or advertising SDKs.</p>
 
-  <h2>How We Use Information</h2>
-  <p>Information collected by third-party services is used to serve ads and improve app performance.</p>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Information you enter into the app—such as student profile names, class/subject names, study tasks, exam schedules, weekly timetables, and app preferences (language and theme)—is stored strictly locally on your device using Android's local storage (<code>SharedPreferences</code>). This data never leaves your device.</p>
 
-  <h2>Data Sharing</h2>
-  <p>We do not sell, trade, or rent your personal data. Third-party services process data under their own privacy policies.</p>
+      <h2>3. Device Permissions</h2>
+      <p>StudySaathi requests only the permissions required to deliver local study reminders and alarms:</p>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> To show study reminders and due-time alarms.</li>
+        <li><strong>Exact Alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> To ring study alarms at the exact scheduled time.</li>
+        <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> To restore scheduled alarms after your phone restarts.</li>
+        <li><strong>Vibrate &amp; Wake Lock (<code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> To alert you reliably when an alarm triggers.</li>
+      </ul>
 
-  <h2>Children’s Privacy</h2>
-  <p>This app is not specifically directed to children under 13. If you believe a child has provided personal information, contact us.</p>
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>StudySaathi does not share any data with third parties, advertisers, or external servers.</p>
 
-  <h2>Changes to This Policy</h2>
-  <p>We may update this policy from time to time. Changes will be posted on this page.</p>
+      <h2>5. Data Deletion</h2>
+      <p>Because all data is stored locally on your device, you have full control over it at all times. You can delete individual tasks, exams, classes, or student profiles inside the app, or remove all app data permanently by clearing the app's storage in Android Settings or uninstalling StudySaathi.</p>
 
-  <h2>Contact Us</h2>
-  <p>If you have questions, contact us at: <strong>sha.group23@gmail.com</strong></p>
-  <p>
-      Please also read our <a href="https://shagroup23.github.io/app-terms.html">	Disclaimer & Terms of Use</a>.
-  </p>
+      <h2>6. Children's Privacy</h2>
+      <p>StudySaathi is safe for students of all ages because it operates offline and does not collect, store on external servers, or share any personal information from any user, including children.</p>
 
-  
+      <h2>7. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
+
+      <h2>8. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a></p>
+    </div>
+  </main>
 </body>
 </html>
